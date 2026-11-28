@@ -24,7 +24,10 @@ eleventyComputed:
 		{% if headshot %}<span class="designer-avatar">{% responsiveImage headshot, "", "8rem" %}</span>{% endif %}
 		<p class="lead">{{ leadText }}</p>
 	</div>
-	{% if sentences.size > 1 %}<p>{{ sentences | slice: 1, sentences.size | join: ". " }}</p>{% endif %}
+	{% if sentences.size > 1 %}
+		{% assign remainder = sentences | slice: 1, sentences.size | join: ". " | paragraphs %}
+		{% for paragraph in remainder %}<p>{{ paragraph }}</p>{% endfor %}
+	{% endif %}
 	{% if author.resume %}
 		<p><a class="button button-outline" href="{{ author.resume }}" target="_blank" rel="noopener">View R&eacute;sum&eacute; <span class="visually-hidden">(PDF, opens in a new tab)</span></a></p>
 	{% endif %}

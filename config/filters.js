@@ -1,4 +1,4 @@
-// Eleventy filters (dates, addresses, URLs, video embeds, tags).
+// Eleventy filters (dates, addresses, paragraphs, URLs, video embeds, tags).
 
 import { formatAddress } from "./helpers/data.js";
 import { relativeDate } from "./helpers/dates.js";
@@ -14,6 +14,8 @@ export default function (eleventyConfig) {
 	);
 
 	eleventyConfig.addFilter("formatAddress", formatAddress);
+
+	eleventyConfig.addFilter("paragraphs", (text) => String(text ?? "").split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean));
 
 	eleventyConfig.addFilter("relativeDate", relativeDate);
 
