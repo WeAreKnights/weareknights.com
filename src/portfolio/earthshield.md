@@ -2,12 +2,13 @@
 title: "EarthShield"
 designer: tonya
 category: Print
-order: 100
+order: 120
 images:
   - portfolio/tonya/earthshield-branding-featured.jpg
-  - portfolio/tonya/earthshield-ad-nature.jpg
-  - portfolio/tonya/earthshield-ad-office.jpg
-  - portfolio/tonya/earthshield-branding.jpg
+  - gallery:
+      - portfolio/tonya/earthshield-ad-nature.jpg
+      - portfolio/tonya/earthshield-ad-office.jpg
+    columns: 2
 credits:
   - role: Agency
     name: unitOne

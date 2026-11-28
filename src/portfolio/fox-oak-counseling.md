@@ -2,12 +2,13 @@
 title: "Fox Oak Counseling"
 designer: tonya
 category: Branding
-order: 120
+order: 110
 images:
   - portfolio/tonya/fox-oak-business-card-featured.jpg
-  - portfolio/tonya/fox-oak-business-card-mockup.jpg
-  - portfolio/tonya/fox-oak-counceling.jpg
-  - portfolio/tonya/fox-oak-flyer.jpg
+  - gallery:
+      - portfolio/tonya/fox-oak-counceling.jpg
+      - portfolio/tonya/fox-oak-flyer.jpg
+    columns: 2
 credits:
   - role: Agency
     name: We Are Knights

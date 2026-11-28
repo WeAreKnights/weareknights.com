@@ -2,8 +2,9 @@
   {
     "id": "mitchell",
     "name": "Mitchell Knight",
-    "bio": "Designer at We Are Knights, focused on brand identity and print.",
-    "avatar": "authors/mitchell.svg",
+    "bio": "Designer at We Are Knights, focused on web and product design.",
+    "avatar": "authors/mitchell.jpg",
+    "headshot": "authors/mitchell-headshot.jpg",
     "social": [
       {
         "platform": "github",
@@ -25,9 +26,10 @@
   {
     "id": "tonya",
     "name": "Tonya Knight",
-    "bio": "Designer at We Are Knights, focused on web and product design.",
+    "bio": "Designer at We Are Knights, focused on brand identity and print.",
     "about": "Tonya Knight is a graphic designer and artist with a passion for all things aesthetic and a strong instinct for ideas. She has guided projects from concept to completion, working directly with clients, leading the creative process, or contributing as part of a larger team. Her work spans brand identity, package design, advertising, web and mobile design, video graphics, and presentations, often in multiple languages, for clients ranging from startups to Fortune 100 companies, including The Coca-Cola Company, vitaminWater, and Arya Laya. Trained in graphic design and fine art, with early experience in photo retouching and large-scale mural painting, she is fluent in Photoshop, Illustrator, InDesign, and PowerPoint, and co-owns the design studio We Are Knights.",
-    "avatar": "authors/tonya.svg",
+    "avatar": "authors/tonya.jpg",
+    "headshot": "authors/tonya-headshot.jpg",
     "resume": "/assets/documents/tonya-knight-resume-2026.pdf",
     "social": [
       {

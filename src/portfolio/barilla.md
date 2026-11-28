@@ -2,11 +2,13 @@
 title: "Barilla"
 designer: tonya
 category: Presentations
-order: 50
+order: 60
 images:
   - portfolio/tonya/barilla-pasta-ppt.jpg
-  - portfolio/tonya/barillla-slide-layout-1.jpg
-  - portfolio/tonya/barillla-slide-layout-2.jpg
+  - gallery:
+      - portfolio/tonya/barillla-slide-layout-1.jpg
+      - portfolio/tonya/barillla-slide-layout-2.jpg
+    columns: 2
 credits:
   - role: Agency
     name: unitOne

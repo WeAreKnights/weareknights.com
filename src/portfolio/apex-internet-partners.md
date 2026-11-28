@@ -2,7 +2,7 @@
 title: "Apex Internet Partners"
 designer: tonya
 category: Branding
-order: 20
+order: 230
 images:
   - portfolio/tonya/apex-internet.jpg
 credits:

@@ -13,7 +13,7 @@ fullWidth: true
 
 <section class="content">
 	<h2>Recent work</h2>
-	{% assign recentProjects = collections.portfolioProjects | reverse | slice: 0, 4 %}
+	{% assign recentProjects = collections.portfolioProjects | slice: 0, 4 %}
 	{% include "components/portfolio/portfolio.liquid", items: recentProjects %}
 	<p><a href="/portfolio/">View the full portfolio &rarr;</a></p>
 </section>

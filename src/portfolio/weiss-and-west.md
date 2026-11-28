@@ -2,7 +2,7 @@
 title: "Weiss & West"
 designer: tonya
 category: Branding
-order: 290
+order: 250
 images:
   - portfolio/tonya/weiss-and-west-logo.jpg
 credits:

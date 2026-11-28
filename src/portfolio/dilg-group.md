@@ -2,7 +2,7 @@
 title: "DILG Group"
 designer: tonya
 category: Print
-order: 90
+order: 220
 images:
   - portfolio/tonya/dilg-print.jpg
 credits:

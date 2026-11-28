@@ -2,11 +2,12 @@
 title: "Zep TimeMist"
 designer: tonya
 category: Print
-order: 260
+order: 170
 images:
   - portfolio/tonya/timemist-featured.jpg
-  - portfolio/tonya/timemist-dark-magazine-mockup.jpg
-  - portfolio/tonya/timemist-light-magazine-mockup.jpg
+  - gallery:
+      - portfolio/tonya/timemist-light-magazine-mockup.jpg
+    columns: 2
 credits:
   - role: Agency
     name: unitOne

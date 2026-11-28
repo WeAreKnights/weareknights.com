@@ -15,11 +15,16 @@ eleventyComputed:
 	{% assign intro = author.about | default: author.bio %}
 	{% assign sentences = intro | split: ". " %}
 	{% if sentences.size > 1 %}
-		<p class="lead">{{ sentences | first }}.</p>
-		<p>{{ sentences | slice: 1, sentences.size | join: ". " }}</p>
+		{% assign leadText = sentences | first | append: "." %}
 	{% else %}
-		<p class="lead">{{ intro }}</p>
+		{% assign leadText = intro %}
 	{% endif %}
+	<div class="designer-intro">
+		{% assign headshot = author.headshot | default: author.avatar %}
+		{% if headshot %}<span class="designer-avatar">{% responsiveImage headshot, "", "8rem" %}</span>{% endif %}
+		<p class="lead">{{ leadText }}</p>
+	</div>
+	{% if sentences.size > 1 %}<p>{{ sentences | slice: 1, sentences.size | join: ". " }}</p>{% endif %}
 	{% if author.resume %}
 		<p><a class="button button-outline" href="{{ author.resume }}" target="_blank" rel="noopener">View R&eacute;sum&eacute; <span class="visually-hidden">(PDF, opens in a new tab)</span></a></p>
 	{% endif %}
@@ -37,7 +42,7 @@ eleventyComputed:
 {% if authorProjects.size > 0 %}
 	<section class="content">
 		<h2>Portfolio</h2>
-		{% assign recentProjects = authorProjects | reverse | slice: 0, 4 %}
+		{% assign recentProjects = authorProjects | slice: 0, 4 %}
 		{% include "components/portfolio/portfolio.liquid", items: recentProjects, isFilterable: true %}
 		<p><a class="button button-outline" href="/portfolio/?designer={{ author.id }}">View Full Portfolio</a></p>
 	</section>

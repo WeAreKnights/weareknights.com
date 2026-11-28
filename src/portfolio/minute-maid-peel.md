@@ -2,7 +2,7 @@
 title: "Minute Maid Peel"
 designer: tonya
 category: Branding
-order: 200
+order: 65
 images:
   - portfolio/tonya/tccc-minute-maid-peel-carton-color.jpg
   - portfolio/tonya/tccc-minute-maid-peel-pack-logo.jpg
